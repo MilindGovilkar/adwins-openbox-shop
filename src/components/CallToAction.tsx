@@ -18,23 +18,25 @@ const CallToAction = () => {
                 Follow us on Instagram for the latest products and exclusive deals.
               </p>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
-                <Button 
-                  size="lg" 
-                  className="bg-white text-primary hover:bg-white/90 shadow-glow"
-                >
-                  <Instagram className="w-5 h-5 mr-2" />
-                  Follow on Instagram
-                  <ArrowRight className="w-5 h-5 ml-2" />
-                </Button>
-                <Button 
-                  variant="outline" 
-                  size="lg"
-                  className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm"
-                >
-                  Browse Products
-                </Button>
-              </div>
+               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+                 <Button 
+                   size="lg" 
+                   className="bg-white text-primary hover:bg-white/90 shadow-glow"
+                   onClick={() => window.open('https://www.instagram.com/adwins.in/?utm_source=qr&igsh=MWQxd3hpd3d3ZzV4aQ%3D%3D#', '_blank')}
+                 >
+                   <Instagram className="w-5 h-5 mr-2" />
+                   Follow on Instagram
+                   <ArrowRight className="w-5 h-5 ml-2" />
+                 </Button>
+                 <Button 
+                   variant="outline" 
+                   size="lg"
+                   className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm"
+                   onClick={() => window.open('https://www.instagram.com/adwins.in/?utm_source=qr&igsh=MWQxd3hpd3d3ZzV4aQ%3D%3D#', '_blank')}
+                 >
+                   Browse Products
+                 </Button>
+               </div>
               
               <p className="text-white/80 text-sm">
                 Check our Instagram for daily updates, new arrivals, and special offers!

@@ -23,21 +23,28 @@ const Hero = () => {
             Trusted E-commerce Platform
           </Badge>
           
-          {/* Main Heading */}
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            <span className="block">Welcome to</span>
-            <span className="block bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent">
-              ADWINS.IN
-            </span>
-          </h1>
+          {/* Logo and Main Heading */}
+          <div className="flex flex-col items-center mb-6">
+            <img 
+              src="/lovable-uploads/810f5112-6e88-4300-894f-431763c7fe72.png" 
+              alt="Adwins.in Logo" 
+              className="w-24 h-24 mb-4"
+            />
+            <h1 className="text-5xl md:text-7xl font-bold leading-tight text-center">
+              <span className="block">Welcome to</span>
+              <span className="block bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent">
+                ADWINS.IN
+              </span>
+            </h1>
+          </div>
           
           {/* Unique Selling Proposition */}
           <div className="mb-8">
             <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-full px-8 py-4 border border-white/20">
               <Package className="w-6 h-6 text-accent" />
-              <span className="text-xl md:text-2xl font-semibold">
-                COD with Open Box
-              </span>
+               <span className="text-xl md:text-2xl font-semibold">
+                 COD (Cash on Delivery) with Open Box
+               </span>
             </div>
           </div>
           
@@ -47,20 +54,25 @@ const Hero = () => {
             Experience shopping with confidence and convenience.
           </p>
           
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button size="lg" className="bg-white text-primary hover:bg-white/90 shadow-glow">
-              Explore Products
-              <ArrowRight className="w-5 h-5 ml-2" />
-            </Button>
-            <Button 
-              variant="outline" 
-              size="lg" 
-              className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm"
-            >
-              Learn More
-            </Button>
-          </div>
+           {/* CTA Buttons */}
+           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+             <Button 
+               size="lg" 
+               className="bg-white text-primary hover:bg-white/90 shadow-glow"
+               onClick={() => window.open('https://www.instagram.com/adwins.in/?utm_source=qr&igsh=MWQxd3hpd3d3ZzV4aQ%3D%3D#', '_blank')}
+             >
+               Explore Products
+               <ArrowRight className="w-5 h-5 ml-2" />
+             </Button>
+             <Button 
+               variant="outline" 
+               size="lg" 
+               className="border-white/30 text-white hover:bg-white/10 backdrop-blur-sm"
+               onClick={() => window.open('https://www.instagram.com/adwins.in/?utm_source=qr&igsh=MWQxd3hpd3d3ZzV4aQ%3D%3D#', '_blank')}
+             >
+               Learn More
+             </Button>
+           </div>
         </div>
       </div>
       

@@ -13,7 +13,7 @@ const Features = () => {
   const features = [
     {
       icon: Package,
-      title: "COD with Open Box",
+      title: "COD (Cash on Delivery) with Open Box",
       description: "Inspect your products before payment. Complete transparency and trust.",
       highlight: true
     },

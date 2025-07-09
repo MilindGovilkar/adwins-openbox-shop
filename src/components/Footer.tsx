@@ -3,7 +3,7 @@ import { Shield, Package, RotateCcw, CreditCard } from "lucide-react";
 
 const Footer = () => {
   const features = [
-    { icon: Package, text: "COD with Open Box" },
+    { icon: Package, text: "COD (Cash on Delivery) with Open Box" },
     { icon: RotateCcw, text: "7-Day Returns" },
     { icon: Shield, text: "Quality Assured" },
     { icon: CreditCard, text: "Minimal Fees" }
@@ -65,12 +65,17 @@ const Footer = () => {
                   +91 98765 43210
                 </a>
               </div>
-              <div>
-                <p className="text-white/60 text-sm">Follow Us</p>
-                <a href="#" className="text-primary hover:text-primary-glow transition-colors">
-                  @adwins.in
-                </a>
-              </div>
+               <div>
+                 <p className="text-white/60 text-sm">Follow Us on Instagram</p>
+                 <a 
+                   href="https://www.instagram.com/adwins.in/?utm_source=qr&igsh=MWQxd3hpd3d3ZzV4aQ%3D%3D#" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   className="text-primary hover:text-primary-glow transition-colors"
+                 >
+                   @adwins.in
+                 </a>
+               </div>
             </div>
           </div>
         </div>
