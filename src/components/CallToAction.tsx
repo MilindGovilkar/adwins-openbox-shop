@@ -56,7 +56,7 @@ const CallToAction = () => {
                 <p className="text-white/80 mb-4">Get in touch for any queries or support</p>
                 <a 
                   href="mailto:contact@adwins.in" 
-                  className="text-accent hover:text-accent/80 font-medium underline"
+                  className="text-white hover:text-white/80 font-medium underline text-lg"
                 >
                   contact@adwins.in
                 </a>
@@ -73,7 +73,7 @@ const CallToAction = () => {
                 <p className="text-white/80 mb-4">Speak directly with our support team</p>
                 <a 
                   href="tel:+919876543210" 
-                  className="text-accent hover:text-accent/80 font-medium underline"
+                  className="text-white hover:text-white/80 font-medium underline text-lg"
                 >
                   +91 98765 43210
                 </a>

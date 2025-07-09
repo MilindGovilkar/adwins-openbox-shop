@@ -55,13 +55,19 @@ const Footer = () => {
             <div className="space-y-4">
               <div>
                 <p className="text-white/60 text-sm">Email</p>
-                <a href="mailto:contact@adwins.in" className="text-primary hover:text-primary-glow transition-colors">
+                <a 
+                  href="mailto:contact@adwins.in" 
+                  className="text-white hover:text-white/80 transition-colors font-medium text-lg"
+                >
                   contact@adwins.in
                 </a>
               </div>
               <div>
                 <p className="text-white/60 text-sm">Phone</p>
-                <a href="tel:+919876543210" className="text-primary hover:text-primary-glow transition-colors">
+                <a 
+                  href="tel:+919876543210" 
+                  className="text-white hover:text-white/80 transition-colors font-medium text-lg"
+                >
                   +91 98765 43210
                 </a>
               </div>
@@ -71,7 +77,7 @@ const Footer = () => {
                    href="https://www.instagram.com/adwins.in/?utm_source=qr&igsh=MWQxd3hpd3d3ZzV4aQ%3D%3D#" 
                    target="_blank" 
                    rel="noopener noreferrer"
-                   className="text-primary hover:text-primary-glow transition-colors"
+                  className="text-white hover:text-white/80 transition-colors font-medium text-lg"
                  >
                    @adwins.in
                  </a>
